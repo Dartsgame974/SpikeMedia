@@ -1,7 +1,7 @@
 {
   "uuid": "7f94d92c-4234-0a36-9646-3a87eb8b5c89",
   "displayName": "Yoru",
-  "description": "Le Japonais Yoru perce des trous dans la réalité pour s'infiltrer derrière les lignes ennemies sans se faire repérer. En faisant preuve d'autant de ruse que d'agressivité, il prend ses cibles par surprise avant qu'elles n'aient le temps de se retourner.",
+  "description": "Japanese native Yoru rips holes straight through reality to infiltrate enemy lines unseen. Using deception and aggression in equal measure, he gets the drop on each target before they know where to look.",
   "developerName": "Stealth",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "dbe8757e-9e92-4ed4-b39f-9dfc589691d4",
-    "displayName": "Duelliste",
-    "description": "Les duellistes sont des combattants indépendants. Leur équipe compte sur eux pour tuer un maximum d'adversaires et provoquer des combats.",
+    "displayName": "Duelist",
+    "description": "Duelists are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/dbe8757e-9e92-4ed4-b39f-9dfc589691d4/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Assault_PrimaryDataAsset"
   },
@@ -36,26 +36,26 @@
   "abilities": [
     {
       "slot": "Grenade",
-      "displayName": "Feinte",
-      "description": "ÉQUIPEZ-vous d'un écho qui se transforme en double de Yoru une fois activé. TIREZ pour activer instantanément le double et l'envoyer vers l'avant. Utilisez le TIR SECONDAIRE pour poser un écho inactif devant vous. UTILISEZ un écho inactif pour le transformer en double et l'envoyer vers l'avant. Le double explose en émettant une lumière aveuglante quand les ennemis le détruisent.",
+      "displayName": "FAKEOUT",
+      "description": "EQUIP <whitebold>Fakeout</>. FIRE to send a destructible clone forward. ALT FIRE to place a marker at your location. INTERACT to transform the marker into a clone.\r\n\r\nClones continuously walk forward and will turn toward the first enemy that shoots it, <debuffred>flashing</> all players looking at it.",
       "displayIcon": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Angle mort",
-      "description": "ÉQUIPEZ-vous d'un fragment dimensionnel instable arraché à la réalité. TIREZ pour lancer le fragment, qui provoquera un éclat aveuglant peu après avoir touché une surface dure.",
+      "displayName": "BLINDSIDE",
+      "description": "EQUIP <whitebold>Blindside</>. FIRE to throw. After bouncing off a surface, explode, <debuffred>flashing</> all players looking at it.",
       "displayIcon": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Visite surprise",
-      "description": "ÉQUIPEZ-vous d'une balise dimensionnelle. TIREZ pour envoyer la balise vers l'avant. Utilisez le TIR SECONDAIRE pour poser une balise stationnaire devant vous. ACTIVEZ la balise pour vous y téléporter. UTILISEZ la balise pour feindre la téléportation. Vous regagnez une charge de Visite surprise toutes les deux éliminations.",
+      "displayName": "GATECRASH",
+      "description": "EQUIP a <whitebold>Gatecrash</>. FIRE to send it forward. ALT FIRE to place. REACTIVATE to teleport to it. INTERACT to fake a teleport.\r\n\r\nResets every two kills.",
       "displayIcon": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Transfert dimensionnel",
-      "description": "ÉQUIPEZ-vous d'un masque qui permet de voir entre les dimensions. TIREZ pour passer dans la dimension de Yoru. Les ennemis hors de la zone ne peuvent ni vous voir ni vous affecter. RÉACTIVEZ pour quitter la dimension de Yoru prématurément.",
+      "displayName": "DIMENSIONAL DRIFT",
+      "description": "EQUIP <whitebold>Dimensional Drift</>. FIRE to become <teal>intangible</> and <teal>invisible</>. <whitebold>Gatecrash</> is accessible during this state. REACTIVATE to exit early.",
       "displayIcon": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ultimate/displayicon.png"
     }
   ],

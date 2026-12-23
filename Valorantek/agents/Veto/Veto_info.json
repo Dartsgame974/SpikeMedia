@@ -1,7 +1,7 @@
 {
   "uuid": "92eeef5d-43b5-1d4a-8d03-b3927a09034b",
   "displayName": "Veto",
-  "description": "Alimenté par une mutation génétique imparable, Veto, l'homme de main sénégalais, défie les règles du combat en neutralisant les pouvoirs et la technologie de ses adversaires. La seule chose que vous trouverez avec Veto sur le champ de bataille, c'est des armes.",
+  "description": "Empowered by an unstoppable DNA mutation, Senegalese enforcer Veto defies the rules of engagement by nullifying his opponent's powers and technology. On Veto's battlefield, gunplay is your only guarantee.",
   "developerName": "Pine",
   "releaseDate": "2025-10-07T22:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "5fc02f99-4091-4486-a531-98459a3e95e9",
-    "displayName": "Sentinelle",
-    "description": "Les sentinelles sont des experts de la défense qui verrouillent l'accès aux zones et surveillent les flancs, tant en attaque qu'en défense.",
+    "displayName": "Sentinel",
+    "description": "Sentinels are defensive experts who can lock down areas and watch flanks, both on attacker and defender rounds.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/5fc02f99-4091-4486-a531-98459a3e95e9/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Sentinel_PrimaryDataAsset"
   },
@@ -44,26 +44,26 @@
   "abilities": [
     {
       "slot": "Ability2",
-      "displayName": "Intercepteur",
-      "description": "ÉQUIPEZ-vous de l'intercepteur. TIREZ pour placer l'intercepteur à l'emplacement prévu. Une fois placé, RÉUTILISEZ cette compétence pour activer. Une fois activé, il détruira les utilitaires qui peuvent REBONDIR sur un joueur et/ou être détruits par des tirs. Les ennemis peuvent détruire l'intercepteur.",
+      "displayName": "Interceptor",
+      "description": "EQUIP a destructible <whitebold>Interceptor</>. FIRE to place. REACTIVATE to activate. While active, destroy any enemy utility that can be shot or would bounce off players in range and line of sight.\r\n\r\nCan be recalled.",
       "displayIcon": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Vortex",
-      "description": "ÉQUIPEZ-vous d'un vortex. TIREZ pour le poser sur le sol. Lorsque vous êtes à portée et que vous regardez le vortex, ACTIVEZ pour vous téléporter jusqu'au vortex. Pendant la PHASE D'ACHATS, le vortex peut être récupéré pour être REDÉPLOYÉ.",
+      "displayName": "Crosscut",
+      "description": "EQUIP a destructible <whitebold>Crosscut</>. FIRE to place. While in range, INTERACT to teleport to it.\r\n\r\nCan be recalled during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Évolution",
-      "description": "Vous commencez INSTANTANÉMENT à muter complètement, vous gagnez un stimulant de combat, de la régénération et vous êtes IMMUNISÉ contre toutes les formes de malus.",
+      "displayName": "Evolution",
+      "description": "INSTANTLY gain <teal>evolution</>.\r\n\r\n<teal>Evolution</> grants <teal>combat stim</>, continuous <teal>healing</>, and <teal>immunity</> to all debuffs and damage, except weapons.",
       "displayIcon": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ultimate/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Étranglement",
-      "description": "ÉQUIPEZ-vous d'un fragment visqueux de votre mutation. TIREZ pour le lancer. Le fragment se déploie lorsqu'il touche le sol, créant un piège qui immobilise les ennemis. Les ennemis retenus sont assourdis et leurs PV se désagrègent. Les ennemis peuvent détruire le piège avant qu'il ne s'active.",
+      "displayName": "Chokehold",
+      "description": "EQUIP a destructible <whitebold>Chokehold</>. FIRE to throw. <whitebold>Chokehold</> <teal>stealths</> after landing. Triggers on nearby visible enemies in range, <debuffred>deafening</>, <debuffred>decaying</>, and <debuffred>tethering</> enemies.\r\n\r\nCan be recalled during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ability1/displayicon.png"
     }
   ],

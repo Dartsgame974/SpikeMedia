@@ -1,11 +1,11 @@
 {
   "uuid": "f94c3b30-42be-e959-889c-5aa313dba261",
   "displayName": "Raze",
-  "description": "Armée de sa personnalité et de sa grosse artillerie, Raze fait une entrée explosive depuis le Brésil. Grâce à sa force brute, elle excelle à débusquer les ennemis retranchés et à faire le ménage dans les espaces étroits, le tout avec une bonne dose de « boum ».",
+  "description": "Raze explodes out of Brazil with her big personality and big guns. With her blunt-force-trauma playstyle, she excels at flushing entrenched enemies and clearing tight spaces with a generous dose of \"boom.\"",
   "developerName": "Clay",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": [
-    "Spécialiste des dégâts de zone"
+    "Area Damage Specialist"
   ],
   "displayIcon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/displayicon.png",
   "displayIconSmall": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/displayicon.png",
@@ -29,8 +29,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "dbe8757e-9e92-4ed4-b39f-9dfc589691d4",
-    "displayName": "Duelliste",
-    "description": "Les duellistes sont des combattants indépendants. Leur équipe compte sur eux pour tuer un maximum d'adversaires et provoquer des combats.",
+    "displayName": "Duelist",
+    "description": "Duelists are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/dbe8757e-9e92-4ed4-b39f-9dfc589691d4/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Assault_PrimaryDataAsset"
   },
@@ -38,26 +38,26 @@
   "abilities": [
     {
       "slot": "Ability1",
-      "displayName": "Pack explosif",
-      "description": "Lancez INSTANTANÉMENT un pack explosif qui se colle aux surfaces. RÉUTILISEZ la compétence pour déclencher l'explosion, ce qui déplace tous ceux qui sont touchés et inflige des dégâts s'il était complètement armé.",
+      "displayName": "Blast Pack",
+      "description": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces and fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies.",
       "displayIcon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Grenade gigogne",
-      "description": "ÉQUIPEZ-vous d'une grenade à sous-munitions. TIREZ pour lancer la grenade. Elle inflige des dégâts et crée des sous-munitions qui blessent tous ceux qui sont à leur portée. Utilisez le TIR SECONDAIRE pour la lancer en cloche. Vous regagnez une charge de Grenade gigogne toutes les deux éliminations.",
+      "displayName": "Paint Shells",
+      "description": "EQUIP <whitebold>Paint Shells</>. FIRE to throw. ALT FIRE to lob. After a delay, explode, dealing <debuffred>damage</> and creating sub-munitions, each also dealing <debuffred>damage</> to all players.\r\n\r\nResets every two kills.",
       "displayIcon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Boum Bot",
-      "description": "ÉQUIPEZ-vous d'un Boum Bot. TIREZ pour déployer le bot, ce qui le propulse en ligne droite sur le sol. Il rebondit contre les murs. Les Boum Bots se verrouillent sur les ennemis situés dans un cône face à eux et les chassent, explosant quand ils les atteignent en infligeant de lourds dégâts.",
+      "displayName": "Boom Bot",
+      "description": "EQUIP a destructible <whitebold>Boom Bot</>. FIRE to send it forward. <debuffred>Chases</> the first enemy it sees, exploding and dealing <debuffred>damage</> to enemies on impact.",
       "displayIcon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Bouquet final",
-      "description": "ÉQUIPEZ-vous d'un lance-roquettes. TIREZ pour lancer une roquette qui inflige de lourds dégâts de zone au premier contact.",
+      "displayName": "Showstopper",
+      "description": "INSTANTLY prepare <whitebold>Showstopper</>. FIRE to launch. Explodes on any surface, dealing high <debuffred>damage</> to all players.",
       "displayIcon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ultimate/displayicon.png"
     }
   ],

@@ -1,12 +1,12 @@
 {
   "uuid": "8e253930-4c05-31dd-1b6c-968525494517",
   "displayName": "Omen",
-  "description": "Spectre d'un souvenir, Omen chasse dans les ténèbres. Il aveugle les ennemis, se téléporte d'un bout à l'autre du champ de bataille et laisse la peur se répandre parmi ses adversaires qui se demandent qui sera sa prochaine victime.",
+  "description": "A phantom of a memory, Omen hunts in the shadows. He renders enemies blind, teleports across the field, then lets paranoia take hold as his foe scrambles to uncover where he might strike next.",
   "developerName": "Wraith",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": [
-    "Mobilité",
-    "Contrôle de la vision"
+    "Mobility",
+    "Vision Control"
   ],
   "displayIcon": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/displayicon.png",
   "displayIconSmall": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/displayicon.png",
@@ -30,8 +30,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "4ee40330-ecdd-4f2f-98a8-eb1243428373",
-    "displayName": "Contrôleur",
-    "description": "Les contrôleurs excellent à diviser les zones dangereuses pour permettre à leur équipe de remporter la victoire.",
+    "displayName": "Controller",
+    "description": "Controllers are experts in slicing up dangerous territory to set their team up for success.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/4ee40330-ecdd-4f2f-98a8-eb1243428373/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Strategist_PrimaryDataAsset"
   },
@@ -39,26 +39,26 @@
   "abilities": [
     {
       "slot": "Ability1",
-      "displayName": "Paranoïa",
-      "description": "ÉQUIPEZ-vous d'un orbe aveuglant. TIREZ pour le lancer vers l'avant, ce qui rend myopes et assourdit brièvement tous les joueurs touchés. Ce projectile peut traverser les murs.",
+      "displayName": "Paranoia",
+      "description": "EQUIP <whitebold>Paranoia</>. FIRE to send it forward. Applies <debuffred>nearsight</> and <debuffred>deafens</> all players.",
       "displayIcon": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Voile sombre",
-      "description": "ÉQUIPEZ-vous d'un orbe d'ombre et entrez dans un monde déphasé afin d'y lancer des orbes. APPUYEZ sur la touche de la compétence pour lancer l'orbe à l'endroit marqué, ce qui crée une sphère d'ombre durable qui bloque la vision. MAINTENEZ LE TIR tout en visant pour éloigner le marqueur. MAINTENEZ LE TIR SECONDAIRE tout en visant pour rapprocher le marqueur. APPUYEZ sur RECHARGER pour repasser en visée normale.",
+      "displayName": "Dark Cover",
+      "description": "ENTER Shadow Vision. REACTIVATE to cast a smoke. HOLD FIRE/ALT FIRE to adjust distance. RELOAD to toggle view.",
       "displayIcon": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Voie des ombres",
-      "description": "ÉQUIPEZ-vous d'une compétence de marche dans les ombres accompagnée d'un indicateur de portée. TIREZ pour commencer une courte canalisation avant de vous téléporter vers l'endroit marqué.",
+      "displayName": "Shrouded Step",
+      "description": "EQUIP a <whitebold>Shrouded Step</>. FIRE to briefly channel, then teleport to a targeted location.",
       "displayIcon": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Depuis les ombres",
-      "description": "ÉQUIPEZ-vous d'une carte tactique. TIREZ pour commencer à vous téléporter vers l'endroit sélectionné. Pendant la téléportation, vous apparaissez sous forme d'ombre. Les ennemis peuvent détruire cette ombre pour annuler votre téléportation. APPUYEZ sur ÉQUIPER pour annuler votre téléportation.",
+      "displayName": "From the Shadows",
+      "description": "EQUIP a tactical map. FIRE to begin a teleport to a selected location. While teleporting, Omen appears as a destructible shade at the destination. REACTIVATE to cancel.",
       "displayIcon": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ultimate/displayicon.png"
     }
   ],

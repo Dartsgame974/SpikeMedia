@@ -1,12 +1,12 @@
 {
   "uuid": "1e58de9c-4950-5125-93e9-a0aee9f98746",
   "displayName": "Killjoy",
-  "description": "Véritable génie originaire d'Allemagne, Killjoy sécurise et défend les positions clés sans effort grâce à son arsenal d'inventions. Si son équipement ne suffit pas à arrêter l'ennemi, ce sont les malus de ses robots qui en feront du menu fretin.",
+  "description": "The genius of Germany, Killjoy effortlessly secures key battlefield positions with her arsenal of inventions. If their damage doesn't take her enemies out, the debuff her robots provide will make short work of them.",
   "developerName": "Killjoy",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": [
-    "Confinement défensif",
-    "Dégâts de zone"
+    "Defensive Lockdown",
+    "Area Damage"
   ],
   "displayIcon": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/displayicon.png",
   "displayIconSmall": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/displayicon.png",
@@ -30,8 +30,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "5fc02f99-4091-4486-a531-98459a3e95e9",
-    "displayName": "Sentinelle",
-    "description": "Les sentinelles sont des experts de la défense qui verrouillent l'accès aux zones et surveillent les flancs, tant en attaque qu'en défense.",
+    "displayName": "Sentinel",
+    "description": "Sentinels are defensive experts who can lock down areas and watch flanks, both on attacker and defender rounds.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/5fc02f99-4091-4486-a531-98459a3e95e9/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Sentinel_PrimaryDataAsset"
   },
@@ -39,26 +39,26 @@
   "abilities": [
     {
       "slot": "Grenade",
-      "displayName": "Essaim de nanites",
-      "description": "ÉQUIPEZ-vous d'une grenade à essaim de nanites. TIREZ pour lancer la grenade. À l'atterrissage, la grenade se camoufle. Utilisez le TIR SECONDAIRE pour la lancer en cloche. ACTIVEZ la grenade pour déployer un essaim de nanites.  ",
+      "displayName": "Nanoswarm",
+      "description": "EQUIP a destructible <whitebold>Nanoswarm</>. FIRE to throw. ALT FIRE to lob. <whitebold>Nanoswarm</> <teal>stealths</> after landing. INTERACT to create a zone that deals <debuffred>damage</> to all players.\r\n\r\nCan be picked up during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Bot-alarme",
-      "description": "ÉQUIPEZ-vous d'un robot d'alarme camouflé. TIREZ pour déployer un robot qui traque les ennemis à sa portée.  Quand il atteint sa cible, le robot explose et inflige l'altération d'état Vulnérable aux ennemis dans la zone. MAINTENEZ LA TOUCHE D'ÉQUIPEMENT pour rappeler un robot déployé.",
+      "displayName": "ALARMBOT",
+      "description": "EQUIP a destructible <whitebold>Alarmbot</>. FIRE to place. <whitebold>Alarmbot</> <teal>stealths</> after placement. Triggers on nearby visible enemies in range. <debuffred>Chases</> the first enemy it sees, exploding and applying <debuffred>vulnerable</>.\r\n\r\nCan be recalled.",
       "displayIcon": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Tourelle",
-      "description": "ÉQUIPEZ-vous d'une tourelle. TIREZ pour déployer une tourelle qui tire sur les ennemis dans un cône de 100 degrés. En ciblant, ÉQUIPEZ à nouveau pour changer l'orientation de la tourelle, MAINTENEZ LE TIR SECONDAIRE pour pivoter. MAINTENEZ LA TOUCHE D'ÉQUIPEMENT pour rappeler la tourelle déployée.",
+      "displayName": "TURRET",
+      "description": "EQUIP a destructible <whitebold>Turret</>. While equipped, REACTIVATE to flip the direction or HOLD ALT FIRE to rotate. FIRE to place. Shoots at enemies in line of sight.\r\n\r\nCan be recalled.",
       "displayIcon": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Confinement",
-      "description": "ÉQUIPEZ-vous d'un dispositif de confinement. TIREZ pour déployer le dispositif. Après un long délai d'activation, le dispositif retient tous les ennemis pris dans sa zone d'effet. Le dispositif peut être détruit par les ennemis.",
+      "displayName": "Lockdown",
+      "description": "EQUIP a destructible <whitebold>Lockdown</>. FIRE to prepare a zone. After a delay, <debuffred>detain</> enemies within range.",
       "displayIcon": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ultimate/displayicon.png"
     }
   ],

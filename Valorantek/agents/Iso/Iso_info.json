@@ -1,7 +1,7 @@
 {
   "uuid": "0e38b510-41a8-5780-5e8f-568b2a4f2d6c",
   "displayName": "Iso",
-  "description": "Venu de Chine et spécialiste de missions délicates, Iso se fond dans le flux de radianite pour démanteler les réseaux ennemis. Capable de restructurer l'énergie ambiante en protection pare-balles, rien ne l'arrêtera sur le chemin de son prochain duel à mort.",
+  "description": "Chinese fixer for hire Iso falls into a flow state to dismantle the opposition. Reconfiguring ambient energy into bulletproof protection, he advances with focus towards his next duel to the death.",
   "developerName": "Sequoia",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "dbe8757e-9e92-4ed4-b39f-9dfc589691d4",
-    "displayName": "Duelliste",
-    "description": "Les duellistes sont des combattants indépendants. Leur équipe compte sur eux pour tuer un maximum d'adversaires et provoquer des combats.",
+    "displayName": "Duelist",
+    "description": "Duelists are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/dbe8757e-9e92-4ed4-b39f-9dfc589691d4/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Assault_PrimaryDataAsset"
   },
@@ -44,27 +44,33 @@
   "abilities": [
     {
       "slot": "Ability1",
-      "displayName": "Sape",
-      "description": "ÉQUIPEZ-vous d'un carreau moléculaire. TIREZ pour le lancer vers l'avant, ce qui rend brièvement vulnérables et neutralise tous les joueurs touchés. Le carreau peut traverser les objets solides, murs y compris.",
+      "displayName": "Undercut",
+      "description": "EQUIP <whitebold>Undercut</>. FIRE to send it forward. Applies <debuffred>suppress</> and <debuffred>vulnerable</> to all players.",
       "displayIcon": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Duel à huis clos",
-      "description": "ÉQUIPEZ-vous d'une arène interdimensionnelle. Utilisez le TIR PRINCIPAL pour produire une colonne d'énergie sur le terrain, vous soignant vous et le premier ennemi touché et l'attirant  avec vous dans l'arène et pour un duel à mort.",
+      "displayName": "Kill Contract",
+      "description": "EQUIP <whitebold>Kill Contract</>. FIRE to send forward a zone that pulls you and the first enemy hit into a duel.\r\n\r\nChannel <whitebold>Focus</> at the start of a duel.",
       "displayIcon": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ultimate/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Tir couplé",
-      "description": "Vous commencez INSTANTANÉMENT à vous concentrer. Une fois concentré : vous gagnez un bouclier absorbant une salve de dégâts de n'importe quelle source, vous rechargez plus vite et vous entrez dans un état fluide pendant lequel les ennemis que vous avez tués ou blessés génèrent un orbe d'énergie. Tirez sur cet orbe pour actualiser votre état fluide et votre bouclier existant, ou pour gagner un nouveau bouclier.",
+      "displayName": "Double Tap",
+      "description": "INSTANTLY channel <whitebold>Focus</>. Gain a shield that blocks one instance of damage.",
       "displayIcon": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Contingence",
-      "description": "PRÉPAREZ une concentration d'énergie prismatique. Utilisez le TIR PRINCIPAL pour projeter un mur d'énergie indestructible qui bloque les balles. Utilisez le TIR SECONDAIRE pour projeter un mur plus lent.",
+      "displayName": "Contingency",
+      "description": "EQUIP <whitebold>Contingency</>. FIRE to push forward an indestructible vision-blocking wall. ALT FIRE for a slower wall.",
       "displayIcon": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/grenade/displayicon.png"
+    },
+    {
+      "slot": "Passive",
+      "displayName": "Focus",
+      "description": "While <whitebold>Focused</>, reload faster and spawn destructible energy orbs from dead enemies Iso has damaged or killed.\r\n\r\nWhen an energy orb is shot, grant a shield that blocks one instance of damage and refresh <whitebold>Focus</>.",
+      "displayIcon": null
     }
   ],
   "voiceLine": null

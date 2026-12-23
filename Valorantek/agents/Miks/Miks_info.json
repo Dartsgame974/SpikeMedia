@@ -1,7 +1,7 @@
 {
   "uuid": "7c8a4701-4de6-9355-b254-e09bc2a34b72",
   "displayName": "Miks",
-  "description": "Tout droit venu de Croatie, Miks monte sur scène en canalisant une énergie sonore pure. Avec sa passion contagieuse et ses pouvoirs soniques, il rassemble son escouade pour avancer à l'unisson et donner le rythme sur le champ de bataille.",
+  "description": "Straight from Croatia, Miks takes the stage channeling pure sound energy. With his infectious passion and sonic powers, he rallies his squad to move as one as they set the tempo on the battlefield together.",
   "developerName": "Iris",
   "releaseDate": "2026-03-18T15:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "4ee40330-ecdd-4f2f-98a8-eb1243428373",
-    "displayName": "Contrôleur",
-    "description": "Les contrôleurs excellent à diviser les zones dangereuses pour permettre à leur équipe de remporter la victoire.",
+    "displayName": "Controller",
+    "description": "Controllers are experts in slicing up dangerous territory to set their team up for success.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/4ee40330-ecdd-4f2f-98a8-eb1243428373/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Strategist_PrimaryDataAsset"
   },
@@ -43,21 +43,27 @@
   },
   "abilities": [
     {
+      "slot": "Grenade",
+      "displayName": "M-pulse",
+      "description": "EQUIP a destructible <whitebold>M-Pulse</>. ALT FIRE to toggle between <debuffred>concuss</> or <teal>heal</>. FIRE to throw. Repeatedly pulses on landing, applying the selected effect on all players within range.",
+      "displayIcon": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/grenade/displayicon.png"
+    },
+    {
       "slot": "Ability2",
-      "displayName": "Forme d'onde",
-      "description": "ÉQUIPEZ-vous d'une carte tactique. TIREZ pour définir les positions. Utilisez le TIR SECONDAIRE pour déployer des fumigènes aux positions sélectionnées.",
+      "displayName": "Waveform",
+      "description": "EQUIP a tactical map. FIRE to set smoke locations. ALT FIRE to cast smokes.",
       "displayIcon": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Harmonisation",
-      "description": "ÉQUIPEZ Harmonisation. Visez un allié et TIREZ pour activer un Stimulant de combat et un bonus de vitesse sur vous-même et l'allié. Ce Stimulant se réinitialise à chaque élimination. Utilisez le TIR SECONDAIRE pour accorder le Stimulant et le bonus de vitesse uniquement à vous-même.",
+      "displayName": "Harmonize",
+      "description": "EQUIP <whitebold>Harmonize</>. FIRE on a targeted ally to grant <teal>combat stim</> and <teal>haste</> to them and yourself. On kills while active, refresh the <teal>buff</> if both <whitebold>Harmonized</> players are still alive. ALT FIRE to self-cast with no refresh.",
       "displayIcon": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Basse sismique",
-      "description": "ÉQUIPEZ Basse sismique. TIREZ pour accumuler et libérer de la Radiance sonique vers l'avant, repoussant, assourdissant et ralentissant les joueurs.",
+      "displayName": "Bassquake",
+      "description": "EQUIP <whitebold>Bassquake</>. FIRE to send forward a zone that <debuffred>deafens</>, <debuffred>knocks back</>, and <debuffred>slows</> all players.",
       "displayIcon": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ultimate/displayicon.png"
     }
   ],

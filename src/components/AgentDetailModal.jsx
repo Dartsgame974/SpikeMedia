@@ -856,7 +856,7 @@ export default function AgentDetailModal({ agent, onClose }) {
                         <h3 className="font-display text-xs font-bold text-red-400 uppercase tracking-widest flex items-center gap-2">
                           <Sparkles className="w-3.5 h-3.5" />
                           <span>Gauntlet Mode Killfeed Icons ({selectedChromaColor === 'All' ? 'Toutes les Couleurs' : selectedChromaColor})</span>
-                          <span className="text-slate-500 font-normal">({allChromaKillfeeds.length} icônes)</span>
+                          <span className="text-slate-500 font-normal">({allChromaKillfeeds.length} icons)</span>
                         </h3>
                         <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3">
                           {allChromaKillfeeds.map((item, idx) => (

@@ -1,7 +1,7 @@
 {
   "uuid": "hush-agent-31-telekinetic-duelist",
   "displayName": "Hush",
-  "description": "Hailing from Guangdong, China, Hush bends reality with telekinetic prowess on the battlefield. As an elusive Duelist, she manipulates enemy positions, creates gravity fields, and repositions through mid-air space with supreme precision.",
+  "description": "Chinese operative Hush uses her telekinesis to close the most classified cases. Fighting with precision and finesse, she redirects her combat utility in midair to disrupt and displace the enemy team before suspending them helplessly for the killing blow.",
   "developerName": "Paprika",
   "releaseDate": "2026-10-20T00:00:00Z",
   "characterTags": null,
@@ -25,41 +25,41 @@
   "isBaseContent": false,
   "role": {
     "uuid": "dbe8757e-9e92-4ed4-b39f-9dfc589691d4",
-    "displayName": "Duelliste",
-    "description": "Les duellistes sont des combattants indépendants. Leur équipe compte sur eux pour tuer un maximum d'adversaires et provoquer des combats.",
-    "displayIcon": "Valorantek/Icons/Roles/Duelist.png",
+    "displayName": "Duelist",
+    "description": "Duelists are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.",
+    "displayIcon": "https://media.valorant-api.com/agents/roles/dbe8757e-9e92-4ed4-b39f-9dfc589691d4/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Assault_PrimaryDataAsset"
   },
   "abilities": [
     {
-      "slot": "Passive",
-      "displayName": "Telekinesis",
-      "description": "Allows interaction with objects, switches, dropped weapons, and the Spike from an extended distance without standing directly on top of them.",
-      "displayIcon": "Valorantek/agents/Hush/abilities/Hush_Passive_Telekinesis.png"
-    },
-    {
-      "slot": "Grenade",
-      "displayName": "Flow",
-      "description": "Anchor marker mobility tool. Dash to the anchor after a short delay, with mid-air hover activation for unpredictable vertical repositioning.",
-      "displayIcon": "Valorantek/agents/Hush/abilities/Hush_C_Flux.png"
-    },
-    {
       "slot": "Ability1",
-      "displayName": "Flash",
-      "description": "Projectile flashbang with steerable detonation mechanics designed to blind enemies holding defensive angles.",
-      "displayIcon": "Valorantek/agents/Hush/abilities/Hush_Q_Flash.png"
+      "displayName": "Flashbulb",
+      "description": "EQUIP <whitebold>Flashbulb</>. FIRE to throw. ALT FIRE to prepare it instead. REACTIVATE to direct it towards your crosshair. Explodes on any surface or after a delay, <debuffred>flashing</> all players looking at it.",
+      "displayIcon": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
       "displayName": "Displacement",
-      "description": "Throws a telekinetic charge that forcefully drags nearby enemies toward the epicenter. Slamming into surfaces or players applies concuss.",
-      "displayIcon": "Valorantek/agents/Hush/abilities/Hush_E_Displacement.png"
+      "description": "EQUIP <whitebold>Displacement</>. FIRE to throw. ALT FIRE to prepare it instead. REACTIVATE to direct it towards your crosshair. Explodes on any surface or after a delay, <debuffred>pulling</> all players towards the center and <debuffred>concussing</> them if they collide with any surface or another player.\r\n\r\nResets every two kills.",
+      "displayIcon": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/abilities/ability2/displayicon.png"
+    },
+    {
+      "slot": "Grenade",
+      "displayName": "Flow",
+      "description": "INSTANTLY create an anchor. If Hush is in the air, briefly levitate in place. After a delay, propel towards it.",
+      "displayIcon": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
       "displayName": "Suspension",
-      "description": "Summons and steers a telekinetic orb that suspends enemies caught in its radius into the air, leaving them exposed and helpless.",
-      "displayIcon": "Valorantek/agents/Hush/abilities/Hush_X_Suspension.png"
+      "description": "INSTANTLY prepare <whitebold>Suspension</>. FIRE to send it forward, steering with your crosshair. REACTIVATE or press FIRE again to detonate, <debuffred>levitating</> all players.",
+      "displayIcon": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/abilities/ultimate/displayicon.png"
+    },
+    {
+      "slot": "Passive",
+      "displayName": "Telekinesis",
+      "description": "Hush can pick up weapons, the Spike, and INTERACT with switches from an increased range.",
+      "displayIcon": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/abilities/passive/displayicon.png"
     }
   ],
   "voiceLine": null

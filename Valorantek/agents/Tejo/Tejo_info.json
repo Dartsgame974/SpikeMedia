@@ -1,7 +1,7 @@
 {
   "uuid": "b444168c-4e35-8076-db47-ef9bf368f384",
   "displayName": "Tejo",
-  "description": "Originaire de Colombie, Tejo est un conseiller vétéran dans le domaine du renseignement. Son système de guidage balistique force les ennemis à perdre du terrain, voire la vie. Ses frappes chirurgicales lui permettent de garder les ennemis sous son emprise.",
+  "description": "A veteran intelligence consultant from Colombia, Tejo’s ballistic guidance system pressures the enemy to relinquish their ground - or their lives. His targeted strikes keep opponents off balance and under his heel.",
   "developerName": "Cashew",
   "releaseDate": "2025-01-08T22:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "1b47567f-8f7b-444b-aae3-b0c634622d10",
-    "displayName": "Initiateur",
-    "description": "Les initiateurs sont là pour aider leur équipe à entrer dans des zones contestées et à repousser les défenseurs.",
+    "displayName": "Initiator",
+    "description": "Initiators challenge angles by setting up their team to enter contested ground and push defenders away.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/1b47567f-8f7b-444b-aae3-b0c634622d10/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Breaker_PrimaryDataAsset"
   },
@@ -44,26 +44,26 @@
   "abilities": [
     {
       "slot": "Ability2",
-      "displayName": "Salve autoguidée",
-      "description": "ÉQUIPEZ-vous d'un système de ciblage en réalité augmentée. TIREZ pour cibler jusqu'à deux positions sur la carte. Utilisez le TIR SECONDAIRE pour lancer des missiles autonomes qui iront jusqu'aux positions ciblées et exploseront de manière répétée pour infliger des dégâts à l'arrivée.",
+      "displayName": "Guided Salvo",
+      "description": "EQUIP a tactical map. FIRE to set locations. ALT FIRE to launch missiles that travel to and repeatedly pulse, dealing <debuffred>damage</> to all players.",
       "displayIcon": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Livraison spéciale",
-      "description": "ÉQUIPEZ-vous d'une grenade adhésive. TIREZ pour la lancer. La grenade se colle à la première surface touchée et explose, désorientant les cibles touchées et leur infligeant des dégâts. Le TIR SECONDAIRE permet de lancer la grenade en la faisant rebondir une fois.",
+      "displayName": "Special Delivery",
+      "description": "EQUIP <whitebold>Special Delivery</>. FIRE to launch. ALT FIRE to launch with a bounce. Explodes on any surface, <debuffred>concussing</> and <debuffred>damaging</> all players.",
       "displayIcon": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Apocalypse",
-      "description": "ÉQUIPEZ-vous d'une carte tactique. TIREZ pour sélectionner le point d'origine de la frappe. TIREZ à nouveau pour définir le point d'arrivée et lancer l'attaque, ce qui provoque une série d'explosions aux dégâts mortels sur la ligne ainsi tracée. Utilisez le TIR SECONDAIRE pendant le ciblage pour annuler le point d'origine.",
+      "displayName": "Armageddon",
+      "description": "EQUIP a tactical map. FIRE to set, pivot and FIRE again to cast a wave that deals high <debuffred>damage</> to all players. ALT FIRE to cancel targeting.",
       "displayIcon": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ultimate/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Drone furtif",
-      "description": "ÉQUIPEZ-vous d'un drone furtif. TIREZ pour lancer le drone vers l'avant et en prendre le contrôle. TIREZ à nouveau pour déclencher une impulsion qui neutralise et révèle les ennemis touchés.",
+      "displayName": "Stealth Drone",
+      "description": "EQUIP a destructible <whitebold>Stealth Drone</>. FIRE to take control. FIRE again to <debuffred>reveal</> and <debuffred>suppress</> nearby enemies in range and line of sight.",
       "displayIcon": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/grenade/displayicon.png"
     }
   ],

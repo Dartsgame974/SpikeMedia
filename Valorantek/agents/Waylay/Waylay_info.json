@@ -1,7 +1,7 @@
 {
   "uuid": "df1cb487-4902-002e-5c17-d28e83e78588",
   "displayName": "Waylay",
-  "description": "Waylay, la prismatique radiante de Thaïlande, se transforme en particules de lumière pour filer sur le champ de bataille. Elle frappe ses cibles à l'aide d'éclats de lumière avant de se remettre à l'abri, le tout en un clin d'œil.",
+  "description": "Thailand's prismatic radiant Waylay transforms into light itself as she darts across the battlefield, striking down her targets through shards of light before flitting back to safety, all in the blink of an eye.",
   "developerName": "Terra",
   "releaseDate": "2025-03-04T22:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "dbe8757e-9e92-4ed4-b39f-9dfc589691d4",
-    "displayName": "Duelliste",
-    "description": "Les duellistes sont des combattants indépendants. Leur équipe compte sur eux pour tuer un maximum d'adversaires et provoquer des combats.",
+    "displayName": "Duelist",
+    "description": "Duelists are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/dbe8757e-9e92-4ed4-b39f-9dfc589691d4/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Assault_PrimaryDataAsset"
   },
@@ -44,26 +44,26 @@
   "abilities": [
     {
       "slot": "Ability2",
-      "displayName": "Réfraction",
-      "description": "Produisez INSTANTANÉMENT une balise lumineuse au sol. RÉACTIVEZ pour revenir rapidement à votre balise sous forme d'une particule de lumière pure. Vous êtes invulnérable pendant ce déplacement. Vous regagnez une charge de Réfraction toutes les deux éliminations.",
+      "displayName": "Refract",
+      "description": "INSTANTLY place a marker at your location. REACTIVATE to travel to it. While traveling, Waylay is <teal>immune</> but cannot see enemies.\r\n\r\nResets every two kills.",
       "displayIcon": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Saturation",
-      "description": "ÉQUIPEZ une masse de lumière. TIREZ pour lancer la masse, qui explose au contact du sol, entravant les joueurs à proximité avec un puissant ralentissement des déplacements et des armes.",
+      "displayName": "Saturate",
+      "description": "EQUIP <whitebold>Saturate</>. FIRE to throw. Explodes on landing, <debuffred>hindering</> all players.",
       "displayIcon": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ability1",
-      "displayName": "Vitesse lumière",
-      "description": "ÉQUIPEZ-vous pour préparer un pic de vitesse. Utilisez le TIR PRINCIPAL pour vous ruer en avant deux fois. Utilisez le TIR SECONDAIRE pour vous ruer une seule fois. Seule la première ruée peut vous faire monter en l'air.",
+      "displayName": "Lightspeed",
+      "description": "EQUIP <whitebold>Lightspeed</>. FIRE to dash forward twice. ALT FIRE to dash forward once.\r\n\r\nOnly the first dash can launch upward.",
       "displayIcon": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Croisée des chemins",
-      "description": "ÉQUIPEZ pour concentrer votre pouvoir prismatique. TIREZ pour créer une image rémanente de vous-même qui projette un rayon de lumière. Après un court délai, vous gagnez une accélération puissante et le rayon s'élargit, ce qui entrave les autres joueurs dans la zone.",
+      "displayName": "Convergent Paths",
+      "description": "EQUIP <whitebold>Convergent Paths</>. FIRE to gain <teal>haste</> and send forward a zone that <debuffred>hinders</> all players.",
       "displayIcon": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ultimate/displayicon.png"
     }
   ],

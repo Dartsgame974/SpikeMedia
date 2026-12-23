@@ -1,11 +1,11 @@
 {
   "uuid": "707eab51-4836-f488-046a-cda6bf494859",
   "displayName": "Viper",
-  "description": "Viper est une chimiste américaine qui déploie un arsenal d'appareils toxiques pour contrôler le champ de bataille et entraver la vision des ennemis. Si les toxines ne suffisent pas à abattre sa proie, ses machinations finiront le travail.",
+  "description": "The American Chemist, Viper deploys an array of poisonous chemical devices to control the battlefield and choke the enemy's vision. If the toxins don't kill her prey, her mindgames surely will.",
   "developerName": "Pandemic",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": [
-    "Spécialiste du contrôle de la vision"
+    "Vision Control Specialist"
   ],
   "displayIcon": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/displayicon.png",
   "displayIconSmall": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/displayicon.png",
@@ -29,8 +29,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "4ee40330-ecdd-4f2f-98a8-eb1243428373",
-    "displayName": "Contrôleur",
-    "description": "Les contrôleurs excellent à diviser les zones dangereuses pour permettre à leur équipe de remporter la victoire.",
+    "displayName": "Controller",
+    "description": "Controllers are experts in slicing up dangerous territory to set their team up for success.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/4ee40330-ecdd-4f2f-98a8-eb1243428373/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Strategist_PrimaryDataAsset"
   },
@@ -38,32 +38,32 @@
   "abilities": [
     {
       "slot": "Ability1",
-      "displayName": "Nuage de poison",
-      "description": "ÉQUIPEZ-vous d'un diffuseur de gaz. TIREZ pour lancer le diffuseur, qui reste présent jusqu'à la fin de la manche. Utilisez le TIR SECONDAIRE pour le lancer en cloche. RÉUTILISEZ la compétence pour créer un nuage de fumée toxique qui désagrège les adversaires à l'intérieur en consommant du carburant. Cette compétence peut être ramassée et REDÉPLOYÉE avant le début de la manche et RÉUTILISÉE plus d'une fois pendant la manche.",
+      "displayName": "Poison Cloud",
+      "description": "EQUIP <whitebold>Poison Cloud</>. FIRE to throw. ALT FIRE to lob. REACTIVATE to consume fuel to create a <whitebold>toxic</> smoke that <debuffred>decays</> enemies.\r\n\r\nCan be picked up during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Écran toxique",
-      "description": "ÉQUIPEZ-vous d'un lance-diffuseurs de gaz qui traverse les obstacles. TIREZ pour déployer une longue ligne de diffuseurs de gaz. RÉUTILISEZ la compétence pour créer un mur de gaz toxique qui désagrège les adversaires qui le franchissent en consommant du carburant. Cette compétence peut être RÉUTILISÉE plus d'une fois.",
+      "displayName": "Toxic Screen",
+      "description": "EQUIP <whitebold>Toxic Screen</>. FIRE to send forward and place a line of emitters. REACTIVATE to consume fuel to create a <whitebold>toxic</> vision-blocking wall that <debuffred>decays</> enemies.",
       "displayIcon": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Morsure du serpent",
-      "description": "ÉQUIPEZ-vous d'un lance-grenades chimiques. TIREZ pour lancer une grenade qui se brise en touchant le sol, créant une zone chimique persistante qui inflige des dégâts et l'altération d'état Vulnérable.",
+      "displayName": "Snake Bite",
+      "description": "EQUIP <whitebold>Snake Bite</>. FIRE to launch. On landing, create a zone that grants <debuffred>vulnerable</> and deals low <debuffred>damage</> to all players.",
       "displayIcon": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Nid de vipères",
-      "description": "ÉQUIPEZ-vous d'un vaporisateur chimique. TIREZ pour vaporiser un nuage chimique tout autour de Viper, créant un large nuage qui rend myopes les joueurs et désagrège les PV des ennemis qui se trouvent dedans. MAINTENEZ la touche de la compétence pour dissiper le nuage prématurément.",
+      "displayName": "Viper's Pit",
+      "description": "EQUIP <whitebold>Viper’s Pit</>. FIRE to form a large <whitebold>toxic</> vision-blocking cloud that <debuffred>decays</> enemies inside.\r\n\r\nHOLD ACTIVATE to cancel the cloud.",
       "displayIcon": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ultimate/displayicon.png"
     },
     {
       "slot": "Passive",
-      "displayName": "Toxicité",
-      "description": "Vous régénérez la toxine qui alimente vos compétences au fil du temps.  Les ennemis qui traversent Nuage de poison, Écran toxique ou Nid de vipères subissent instantanément 30 pts de désagrégation. Plus ils restent longtemps dans la zone d'effet, plus le niveau de désagrégation augmente.",
+      "displayName": "Toxin",
+      "description": "Viper’s <whitebold>Toxin</> continuously inflicts <debuffred>decay</> when enemies come in contact. Passively recharge fuel over time.",
       "displayIcon": null
     }
   ],

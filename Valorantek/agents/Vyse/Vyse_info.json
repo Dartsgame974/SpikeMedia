@@ -1,7 +1,7 @@
 {
   "uuid": "efba5359-4016-a1e5-7626-b1ae76895940",
   "displayName": "Vyse",
-  "description": "La génie du métal Vyse utilise le métal liquide pour isoler, piéger et désarmer ses ennemis. Par la ruse et la manipulation, elle force tous ses adversaires à craindre le champ de bataille lui-même.",
+  "description": "Metallic mastermind Vyse unleashes liquid metal to isolate, trap, and disarm her enemies. Through cunning and manipulation, she forces all who oppose her to fear the battlefield itself.",
   "developerName": "Nox",
   "releaseDate": "1970-01-01T00:00:00Z",
   "characterTags": null,
@@ -27,8 +27,8 @@
   "isBaseContent": false,
   "role": {
     "uuid": "5fc02f99-4091-4486-a531-98459a3e95e9",
-    "displayName": "Sentinelle",
-    "description": "Les sentinelles sont des experts de la défense qui verrouillent l'accès aux zones et surveillent les flancs, tant en attaque qu'en défense.",
+    "displayName": "Sentinel",
+    "description": "Sentinels are defensive experts who can lock down areas and watch flanks, both on attacker and defender rounds.",
     "displayIcon": "https://media.valorant-api.com/agents/roles/5fc02f99-4091-4486-a531-98459a3e95e9/displayicon.png",
     "assetPath": "ShooterGame/Content/Characters/_Core/Roles/Sentinel_PrimaryDataAsset"
   },
@@ -44,26 +44,26 @@
   "abilities": [
     {
       "slot": "Ability1",
-      "displayName": "Cisaille",
-      "description": "ÉQUIPEZ-vous de filaments de métal liquide. TIREZ pour placer un piège invisible sur un mur. Lorsqu'un ennemi passe devant, un mur indestructible jaillit du sol derrière lui. Le mur ne dure qu'un bref instant avant de disparaître.",
+      "displayName": "Shear",
+      "description": "EQUIP <whitebold>Shear</>. FIRE to place. <whitebold>Shear</> <teal>stealths</> after placement. Triggers when enemies walk on it, and after a delay, create a brief indestructible wall.\r\n\r\nCan be recalled during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ability1/displayicon.png"
     },
     {
       "slot": "Ability2",
-      "displayName": "Rose métallique",
-      "description": "ÉQUIPEZ-vous d'une rose métallique. Visez une surface et TIREZ pour placer une rose métallique furtive, ou utilisez le TIR SECONDAIRE pour placer la rose métallique à travers la surface. RÉUTILISEZ pour aveugler tous les joueurs qui la regardent. La rose peut être ramassée pour être REDÉPLOYÉE.",
+      "displayName": "Arc Rose",
+      "description": "EQUIP a destructible <whitebold>Arc Rose</>. FIRE to place. ALT FIRE to place it through a wall. REACTIVATE to <debuffred>flash</> all players looking at it. \r\n\r\nCan be recalled.",
       "displayIcon": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ability2/displayicon.png"
     },
     {
       "slot": "Grenade",
-      "displayName": "Ronces barbelées",
-      "description": "ÉQUIPEZ-vous d'un nid de métal liquide. TIREZ pour le lancer. En retombant, le nid devient invisible. Une fois ACTIVÉ, il s'étend en un large nid de ronces barbelées qui ralentit et blesse tous les joueurs qui le traversent.",
+      "displayName": "Razorvine",
+      "description": "EQUIP a destructible <whitebold>Razorvine</>. FIRE to throw. <whitebold>Razorvine</> <teal>stealths</> after landing. INTERACT to create a zone that <debuffred>slows</> and deals <debuffred>damage</> when players move through it.\r\n\r\nCan be recalled during BUY PHASE.",
       "displayIcon": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/grenade/displayicon.png"
     },
     {
       "slot": "Ultimate",
-      "displayName": "Jardin d'acier",
-      "description": "ÉQUIPEZ-vous d'une ronce de métal liquide. TIREZ pour faire éclater le métal autour de vous en un torrent de ronces métalliques, ce qui ENRAYE les armes principales des adversaires après un bref délai.",
+      "displayName": "Steel Garden",
+      "description": "EQUIP <whitebold>Steel Garden</>. FIRE to prepare a zone. After a delay, <debuffred>jam</> enemy primary weapons within range.",
       "displayIcon": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ultimate/displayicon.png"
     }
   ],
